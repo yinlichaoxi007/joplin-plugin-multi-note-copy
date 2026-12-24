@@ -1,0 +1,23 @@
+{
+  "manifest_version": 1,
+  "id": "io.github.yinlichaoxi007.multi-note-copy",
+  "app_min_version": "3.0.0",
+  "version": "0.1.0",
+  "name": "Multi Note Copy",
+  "description": "Copy the contents of multiple selected notes to the clipboard in the current note-list display order.",
+  "author": "yinlichaoxi007",
+  "repository_url": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy",
+  "homepage_url": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy#readme",
+  "keywords": [
+    "copy",
+    "multi-select",
+    "clipboard",
+    "notes"
+  ],
+  "categories": [
+    "productivity"
+  ],
+  "platforms": [
+    "desktop"
+  ]
+}
