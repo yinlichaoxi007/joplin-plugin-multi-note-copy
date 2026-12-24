@@ -1,14 +1,32 @@
 {
   "name": "joplin-plugin-multi-note-copy",
   "version": "0.1.0",
-  "private": true,
-  "license": "MIT",
-  "keywords": [
-    "joplin-plugin"
-  ],
   "description": "Joplin plugin: copy the contents of multiple selected notes to the clipboard in the current note-list display order.",
+  "license": "MIT",
+  "author": "yinlichaoxi007",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy.git"
+  },
+  "homepage": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy#readme",
+  "bugs": {
+    "url": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy/issues"
+  },
+  "keywords": [
+    "joplin-plugin",
+    "joplin",
+    "notes",
+    "copy",
+    "clipboard"
+  ],
+  "files": [
+    "publish/",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "build": "node build.js",
+    "dist": "node build.js",
+    "prepare": "node build.js",
     "test": "node tests/test-plugin.js"
   }
 }

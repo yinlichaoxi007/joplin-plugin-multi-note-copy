@@ -98,10 +98,10 @@
 
 ```powershell
 node tests/test-plugin.js   # 使用 mock 的 joplin API 运行单元测试
-node build.js               # 生成 dist/io.github.yinlichaoxi007.multi-note-copy.jpl
+node build.js               # 生成 publish/io.github.yinlichaoxi007.multi-note-copy.jpl 与 .json
 ```
 
-`.jpl` 是包含 `manifest.json` 与 `index.js` 的 tar 包，`build.js` 调用系统 `tar` 生成。
+`.jpl` 是包含 `manifest.json`、`index.js` 和 `icons/` 的 tar 包，`build.js` 调用系统 `tar` 生成；`publish/` 下的 `.json` 为插件清单副本，供 Joplin 官方插件仓库读取。
 
 `tests/make-selftest.js` 可生成临时自测版插件包，用于在真实 Joplin 中验证复制结果：
 
@@ -223,10 +223,10 @@ The plugin reads Joplin's language **once at startup** and registers the matchin
 
 ```powershell
 node tests/test-plugin.js   # unit tests with a mocked joplin API
-node build.js               # builds dist/io.github.yinlichaoxi007.multi-note-copy.jpl
+node build.js               # builds publish/io.github.yinlichaoxi007.multi-note-copy.jpl and .json
 ```
 
-A `.jpl` file is a tar archive containing `manifest.json` and `index.js`; `build.js` invokes the system `tar` command.
+A `.jpl` file is a tar archive containing `manifest.json`, `index.js`, and `icons/`; `build.js` invokes the system `tar` command. The `.json` file in `publish/` is a copy of the plugin manifest for the official Joplin plugin repository.
 
 `tests/make-selftest.js` can generate a temporary self-test plugin package for verifying copy results in a real Joplin instance:
 

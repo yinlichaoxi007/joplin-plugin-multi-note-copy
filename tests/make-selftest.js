@@ -43,5 +43,11 @@ code = code.replace(marker, replacement);
 fs.writeFileSync(path.join(outStage, 'index.js'), code);
 
 const outFile = path.join(outStage, `${manifest.id}.jpl`);
-execFileSync('tar', ['-cf', outFile, '-C', outStage, 'manifest.json', 'index.js'], { stdio: 'inherit' });
+const iconsDir = path.join(root, 'src', 'icons');
+const tarArgs = ['-cf', outFile, '-C', outStage, 'manifest.json', 'index.js'];
+if (fs.existsSync(iconsDir)) {
+  fs.cpSync(iconsDir, path.join(outStage, 'icons'), { recursive: true });
+  tarArgs.push('icons');
+}
+execFileSync('tar', tarArgs, { stdio: 'inherit' });
 console.log(outFile);
